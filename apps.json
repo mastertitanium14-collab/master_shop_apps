@@ -1,0 +1,20 @@
+[
+  {
+    "name": "MasterZapret",
+    "desc": "Ядровой обход блокировок (ALT11 • TCP + QUIC) и выбор DNS",
+    "pkg": "com.masteros.zapret",
+    "url": "https://raw.githubusercontent.com/mastertitanium14-collab/master_shop_apps/main/MasterZapret.apk"
+  },
+  {
+    "name": "MasterMemory",
+    "desc": "Плавающий сканер и редактор памяти игр (Android 16)",
+    "pkg": "com.masteros.mem",
+    "url": "https://raw.githubusercontent.com/mastertitanium14-collab/master_shop_apps/main/MasterMemory.apk"
+  },
+  {
+    "name": "Master OS Обновления",
+    "desc": "Системный центр OTA-обновлений Master OS",
+    "pkg": "com.masteros.updater",
+    "url": "https://raw.githubusercontent.com/mastertitanium14-collab/master_shop_apps/main/MasterUpdater.apk"
+  }
+]
